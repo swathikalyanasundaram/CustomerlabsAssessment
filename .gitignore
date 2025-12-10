@@ -1,0 +1,8 @@
+venv/
+analytics.duckdb
+*.pyc
+__pycache__/
+*.log
+*.json
+*.key
+.env

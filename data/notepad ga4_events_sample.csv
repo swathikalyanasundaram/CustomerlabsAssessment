@@ -1,0 +1,12 @@
+event_timestamp,event_name,user_pseudo_id,session_id,source,medium,campaign,page_location
+2024-10-01T10:00:00Z,page_view,USER123,101,google,cpc,summer_sale,https://example.com/home
+2024-10-01T10:02:00Z,session_start,USER123,101,google,cpc,summer_sale,https://example.com/home
+2024-10-01T10:05:00Z,page_view,USER123,101,google,cpc,summer_sale,https://example.com/product
+
+2024-10-02T12:15:00Z,session_start,USER456,201,facebook,paid,spring_launch,https://example.com/home
+2024-10-02T12:17:00Z,page_view,USER456,201,facebook,paid,spring_launch,https://example.com/category
+2024-10-02T12:25:00Z,purchase,USER456,201,facebook,paid,spring_launch,https://example.com/checkout
+
+2024-10-03T09:00:00Z,session_start,USER789,301,organic,search,none,https://example.com/home
+2024-10-03T09:03:00Z,page_view,USER789,301,organic,search,none,https://example.com/blog
+2024-10-03T09:10:00Z,purchase,USER789,301,organic,search,none,https://example.com/checkout
