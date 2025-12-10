@@ -1,0 +1,50 @@
+# Real-time Attribution Dashboard
+
+## Overview
+This project implements a **near-real-time attribution pipeline and dashboard** to calculate **First-Click** and **Last-Click** attribution for user events. It demonstrates end-to-end **data ingestion, processing, and visualization** using Python, Apache Spark, DBT, and Streamlit.
+
+---
+
+## Features
+- Real-time event streaming
+- Batch processing for historical data
+- Attribution calculation: **First-Click & Last-Click**
+- Interactive dashboard with filtering and visualizations
+- Fully documented project structure
+
+---
+
+## Folder Structure
+realtime-attribution-local/
+│
+├── data/ # Input CSV files
+├── dbt_project/ # DBT project folder
+│ ├── analyses/ # DBT analyses
+│ ├── macros/ # DBT macros
+│ ├── models/ # DBT models
+│ ├── seeds/ # Seed data for DBT
+│ ├── snapshots/ # DBT snapshots
+│ ├── tests/ # DBT tests
+│ ├── attribution.py # Attribution logic
+│ ├── dashboard.py # Dashboard script
+│ ├── dbt_local.db # SQLite database for DBT
+│ ├── dbt_project.yml # DBT project configuration
+│ ├── import_pandas.py # Data helper script
+│ ├── load_csv_sqlite.py # CSV to DB loader
+│ └── stream_demo.py # Streaming demo script
+└── .gitignore
+
+## Setup Instructions
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/swathikalyanasundaram/CustomerlabsAssessment.git
+cd CustomerlabsAssessment
+
+
+### 2. Create a virtual environment
+python -m venv venv
+venv\Scripts\activate
+
+### 3. Launch the dashboard
+python dbt_project/dashboard.py
